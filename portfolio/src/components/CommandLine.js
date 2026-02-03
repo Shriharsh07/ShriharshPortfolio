@@ -11,10 +11,13 @@ export default function CommandLine({ onThemeChange }) {
   const push = (line) => setHistory((h) => [...h, line]);
 
   const helpCommands = [
-    "projects",
-    "theme [terminal|crt|light]",
-    "clear",
-    "social",
+    "🚀 projects - View all projects",
+    "🏆 certifications - View certifications",
+    "💼 resume - Open resume page",
+    "📧 contact - Get contact info",
+    "🌐 social - Show social links",
+    "🎨 about - About me",
+    "🧹 clear - Clear terminal",
   ];
 
   const handleSubmit = (e) => {
@@ -49,12 +52,25 @@ export default function CommandLine({ onThemeChange }) {
         push("GitHub: https://github.com/Shriharsh07");
         break;
       case "certifications":
-        push("Opening certifications page...");
+        push("🏆 Opening certifications page...");
         navigate("/certifications");
         break;
-
+      case "resume":
+        push("💼 Opening resume page...");
+        navigate("/resume");
+        break;
+      case "contact":
+        push("📧 Opening contact page...");
+        navigate("/contact");
+        break;
+      case "about":
+        push("👋 Hi! I'm Shriharsh, a Backend Engineer");
+        push("🚀 Specialized in Go, AWS, and MySQL");
+        push("💡 Passionate about building scalable solutions");
+        break;
       default:
-        push(`Command not found: ${cmd}`);
+        push(`❌ Command not found: ${cmd}`);
+        push("💡 Type 'help' to see available commands");
         break;
     }
 
@@ -78,7 +94,7 @@ export default function CommandLine({ onThemeChange }) {
           value={value}
           onChange={(e) => setValue(e.target.value)}
           autoFocus
-          placeholder="type a command... (help)"
+          placeholder="✨ Type 'help' for commands..."
         />
       </form>
     </div>

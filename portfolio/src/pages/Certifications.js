@@ -12,7 +12,7 @@ const certs = [
 export default function Certifications() {
   return (
     <section className="terminal page-content">
-      <div className="prompt">$ certifications</div>
+      <div className="prompt">🏆 Certifications</div>
 
       <div className="cert-full-list">
         {certs.map((c) => (

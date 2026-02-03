@@ -89,7 +89,7 @@ export default function Projects() {
 
   return (
     <section className="terminal page-content">
-      <div className="prompt">$ projects</div>
+      <div className="prompt">💼 Projects</div>
 
       <div className="project-full-list">
         {PROJECTS.map((p) => (

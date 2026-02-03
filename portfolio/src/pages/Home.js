@@ -40,14 +40,14 @@ export default function Home() {
     <section className="terminal page-content">
       {/* HERO — replaced typing animation per your choice (B) */}
       <div className="hero">
-        <h1 className="hero-title">Hi, I’m Shriharsh.</h1>
-        <p className="hero-sub">Backend Engineer — Go | AWS | MySQL</p>
+        <h1 className="hero-title">Hi, I'm Shriharsh. 👋</h1>
+        <p className="hero-sub">🚀 Backend Engineer — Go | AWS | MySQL</p>
         <p className="hero-desc">{headline}</p>
       </div>
 
       {/* Featured Projects */}
       <div className="section featured-projects">
-        <h3>$ featured_projects</h3>
+        <h3>✨ Featured Projects</h3>
         <div className="featured-grid">
           {FEATURED.map((p) => (
             <div key={p.id} className="featured-card">
@@ -74,7 +74,7 @@ export default function Home() {
       </div>
 
       <div className="section skills">
-        <h3>$ skills</h3>
+        <h3>🛠️ Skills & Technologies</h3>
         <div className="chips">
           {Skills.map((skill) => (
             <span key={skill} className="chip">
@@ -85,7 +85,7 @@ export default function Home() {
       </div>
 
       <div className="section terminal-area">
-        <h3>$ terminal</h3>
+        <h3>💻 Interactive Terminal</h3>
         <CommandLine />
       </div>
     </section>

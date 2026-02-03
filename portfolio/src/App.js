@@ -6,7 +6,6 @@ import Resume from "./pages/Resume";
 import Contact from "./pages/Contact";
 import Certifications from "./pages/Certifications";
 import CommandPalette from "./components/CommandPalette";
-import AudioEngine from "./components/AudioEngine";
 import Loader from "./components/Loader";
 import FloatingPaletteButton from "./components/FloatingPaletteButton";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
@@ -75,7 +74,6 @@ export default function App() {
         className={`app-root ${theme === "crt" ? "crt" : ""}`}
         style={{ display: isLoading ? "none" : "block" }}
       >
-        <AudioEngine />
         <nav className="top-nav">
           <div className="brand">$ shriharsh@portfolio:~$</div>
 
